@@ -1,0 +1,33 @@
+# 用户私人数据
+history.yaml
+config.yaml
+
+# 用户生成的内容（保留示例）
+content/*
+!content/example-post.md
+
+# 用户上传的底图
+底图/*.jpg
+底图/*.png
+底图/*.jpeg
+底图/*.webp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 备份文件
+*.bak
+*.md.bak
+
+# 生成的封面图
+cover.png
+*.png
+!底图/README.md
